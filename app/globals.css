@@ -2,26 +2,73 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #0A0A0A;
+  color: #ededed;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  overflow: hidden;
 }
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
-  }
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #404040;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #505050;
+}
+
+/* Monaco editor container */
+.monaco-editor-container {
+  height: 100%;
+  width: 100%;
+}
+
+/* Severity decoration underlines */
+.monaco-severity-critical {
+  text-decoration: underline wavy #EF4444;
+  text-underline-offset: 3px;
+}
+.monaco-severity-high {
+  text-decoration: underline wavy #F97316;
+  text-underline-offset: 3px;
+}
+.monaco-severity-medium {
+  text-decoration: underline wavy #EAB308;
+  text-underline-offset: 3px;
+}
+.monaco-severity-low {
+  text-decoration: underline wavy #3B82F6;
+  text-underline-offset: 3px;
+}
+.monaco-severity-info {
+  text-decoration: underline wavy #6B7280;
+  text-underline-offset: 3px;
+}
+
+/* Heatmap background decorations */
+.monaco-heatmap-high {
+  background-color: rgba(124, 58, 237, 0.15);
+}
+.monaco-heatmap-medium {
+  background-color: rgba(124, 58, 237, 0.08);
+}
+.monaco-heatmap-low {
+  background-color: rgba(124, 58, 237, 0.04);
 }

@@ -6,11 +6,16 @@ const config: Config = {
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
     "./app/**/*.{js,ts,jsx,tsx,mdx}",
   ],
+  darkMode: 'class',
   theme: {
     extend: {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
+        'sential-purple': '#7C3AED',
+        'sential-bg': '#0F0F0F',
+        'sential-surface': '#0D0D0D',
+        'sential-border': '#1F1F1F',
       },
     },
   },
